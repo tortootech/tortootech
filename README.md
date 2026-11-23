@@ -1,6 +1,6 @@
 # Hi, I'm Vartika Yadav
 
-**Third-year BBA student (Digital Marketing) at JECRC University, Jaipur, building a Business Analyst portfolio.**
+**Third-year BBA student at JECRC University, Jaipur, building a Business Analyst portfolio.**
 
 I turn messy data into clear decisions. Each project below uses real or realistic data, SQL for the analysis, Power BI for the dashboard, and BRD/FRD/SRS documents for the requirements.
 
@@ -11,13 +11,6 @@ I turn messy data into clear decisions. Each project below uses real or realisti
 | [**Price vs Volume: HUL and Britannia**](https://github.com/tortootech/price-vs-volume-hul-britannia) | 18 quarters of reported results. Britannia's volume grew about 1% when its price/mix gap was 6+ points, against about 6.7% otherwise. HUL showed no such penalty. | PostgreSQL, Excel, Agile |
 | [**Quick-Commerce Profitability: Blinkit vs Zepto vs Instamart**](https://github.com/tortootech/quickcommerce-blinkit-zepto-profitability) | 450,000 synthetic orders, per-order unit economics and a 5-page dashboard. Blinkit's EBITDA per order is about -Rs 3 vs -Rs 79 for Zepto. | PostgreSQL, Power BI, Excel |
 | [**NovaCart Recommendation Engine**](https://github.com/tortootech/novacart-recommendation-engine-ba) | 21-page BA report: BRD, A/B testing requirements, KPI definitions, DPDP Act compliance, plus a Power BI dashboard. | Power BI, DAX, BRD |
-
-## Dashboards
-**NovaCart (Power BI):** AOV 159.33 BRL, repeat purchase rate 3.12%, revenue by month, category and state.
-
-![NovaCart dashboard](https://raw.githubusercontent.com/tortootech/novacart-recommendation-engine-ba/main/dashboard/novacart_dashboard.png)
-
-**Quick-Commerce Profitability (Power BI, 5 pages):** EBITDA trend, FY26 per-order P&L, delivery radius, discount intensity and annual burn. [Open the file](https://github.com/tortootech/quickcommerce-blinkit-zepto-profitability/blob/main/QuickCommerce_Dashboard.pbix).
 
 ## SQL
 A query from the quick-commerce project: discount intensity by company and year, with the year-on-year change using `LAG()`.
